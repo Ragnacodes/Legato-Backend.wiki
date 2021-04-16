@@ -1,5 +1,5 @@
 ### Documentation
-- [Authentication](api/auth.md)
-- [Scenario](api/scenario.md)
-- [Service](api/service.md)
-- [Webhook](api/webhook.md)
+- [Authentication](auth_doc.md)
+- [Scenario](scenario_doc.md)
+- [Service](service_doc.md)
+- [Webhook](webhook_doc.md)
