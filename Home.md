@@ -1,5 +1,3 @@
-# Legato Backend
-
 # Documentation
 
 ### APIs
