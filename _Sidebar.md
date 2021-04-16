@@ -1,5 +1,4 @@
-## Documentation
-### API
+### Documentation
 - [Authentication](api/auth.md)
 - [Scenario](api/scenario.md)
 - [Service](api/service.md)
